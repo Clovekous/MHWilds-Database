@@ -1,8 +1,8 @@
 """Download Monster Hunter Wilds icons, region art and camp map screenshots from the
-Monster Hunter Wiki (monsterhunterwiki.org) for the images used by site/.
+Monster Hunter Wiki (monsterhunterwiki.org) for the images used by docs/.
 
-Usage:  python3 -I tools/fetch_assets.py site/db.js site/img
-Writes image files under site/img/ and site/img/manifest.js (window.IMG).
+Usage:  python3 -I tools/fetch_assets.py docs/db.js docs/img
+Writes image files under docs/img/ and docs/img/manifest.js (window.IMG).
 Files already on disk are skipped, so re-running only fetches what's missing.
 Images are game assets (c) Capcom, collected by the wiki community; for personal, non-commercial use.
 """

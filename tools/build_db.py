@@ -1,4 +1,4 @@
-"""Build site/db.js from raw MH Wilds JSON downloaded from https://wilds.mhdb.io/en/<endpoint>.
+"""Build docs/db.js from raw MH Wilds JSON downloaded from https://wilds.mhdb.io/en/<endpoint>.
 
 Usage:  python3 -I tools/build_db.py <raw_json_dir> <output_db_js>
 Endpoints expected in raw dir: monsters, weapons, armor, armorsets (armor/sets), skills, items,

@@ -3,12 +3,14 @@
 A web version of the MHWorld Database Android app, rebuilt for Monster Hunter Wilds.
 
 ## Open it
-Open `site/index.html` in a browser. You don't need a server or a build step.
+Open `docs/index.html` in a browser. You don't need a server or a build step.
+
+Live site (GitHub Pages): https://clovekous.github.io/MHWilds-Database/
 
 ## On your phone
 The site is built for phones too: a bottom tab bar (Monsters, Quests, Weapons, Armor, More), bottom-sheet pickers and a one-column layout.
 
-To install it like an app, host the `site` folder over HTTPS (for example GitHub Pages), open it on the phone, then use **Add to Home Screen** (Safari share menu, or Chrome's menu). It opens full screen and works offline after the first visit. After changing `db.js` or `app.js`, bump `VERSION` in `site/sw.js` so installed copies pick up the update.
+To install it like an app, host the `docs` folder over HTTPS (for example GitHub Pages), open it on the phone, then use **Add to Home Screen** (Safari share menu, or Chrome's menu). It opens full screen and works offline after the first visit. After changing `db.js` or `app.js`, bump `VERSION` in `docs/sw.js` so installed copies pick up the update.
 
 ## What's in it
 - **Quests**: 220 quests (assignments, optional, event, challenge, arena) with objectives, locale, rewards and unlock chains
@@ -33,15 +35,15 @@ curl -s -o armorsets.json https://wilds.mhdb.io/en/armor/sets
 curl -s -o melodies.json https://wilds.mhdb.io/en/weapons/hunting-horn/melodies
 cd .. && python3 -I tools/fetch_quests.py raw/quests.json   # quests from the Monster Hunter Wiki
 python3 -I tools/fetch_gathering.py raw   # gathering areas (wiki) + map coordinates (wildsmap)
-python3 -I tools/fetch_small.py raw site/img   # small monsters + icons (wiki)
-python3 -I tools/build_db.py raw site/db.js
+python3 -I tools/fetch_small.py raw docs/img   # small monsters + icons (wiki)
+python3 -I tools/build_db.py raw docs/db.js
 ```
 
 Then refresh the game icons and maps (downloads only files that are missing):
 
 ```sh
-python3 -I tools/fetch_assets.py site/db.js site/img
-python3 -I tools/render_maps.py site/db.js site/img   # region maps: needs Google Chrome and internet (three.js)
+python3 -I tools/fetch_assets.py docs/db.js docs/img
+python3 -I tools/render_maps.py docs/db.js docs/img   # region maps: needs Google Chrome and internet (three.js)
 ```
 
 Icons, region art and camp map screenshots come from the Monster Hunter Wiki (https://monsterhunterwiki.org). They are Capcom game assets, so keep this project personal and non-commercial.

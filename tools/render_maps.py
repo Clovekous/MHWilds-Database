@@ -1,8 +1,8 @@
 """Render a top-down picture of each region from Cola's open 3D map (https://github.com/c-ola/wildsmap)
-and save site/img/map/{locId}.jpg plus site/img/maps.js (window.RMAP = bounds in game x/z coordinates).
+and save docs/img/map/{locId}.jpg plus docs/img/maps.js (window.RMAP = bounds in game x/z coordinates).
 
 Needs Google Chrome (headless, software WebGL) and an internet connection (three.js loads from unpkg).
-Usage:  python3 -I tools/render_maps.py site/db.js site/img
+Usage:  python3 -I tools/render_maps.py docs/db.js docs/img
 """
 import functools, http.server, json, os, subprocess, sys, threading, urllib.request
 

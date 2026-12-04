@@ -1,7 +1,7 @@
 """Download Monster Hunter Wilds small monsters from the Monster Hunter Wiki (the MHDB API only lists
-large monsters). Saves raw/small.json and icons in site/img/sm/.
+large monsters). Saves raw/small.json and icons in docs/img/sm/.
 
-Usage:  python3 -I tools/fetch_small.py raw site/img
+Usage:  python3 -I tools/fetch_small.py raw docs/img
 """
 import html, json, os, re, sys, time, urllib.parse, urllib.request
 
