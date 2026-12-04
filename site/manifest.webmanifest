@@ -1,0 +1,16 @@
+{
+  "name": "MH Wilds Database",
+  "short_name": "MH Wilds DB",
+  "description": "Hunter's notes for Monster Hunter Wilds: monsters, quests, weapons, armor, set builder.",
+  "start_url": "./#monsters",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120f0b",
+  "theme_color": "#120f0b",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,1313 @@
+[
+ {
+  "n": "Baunos",
+  "cls": "Wingdrake",
+  "d": "Winged wyverns that inhabit the Windward Plains. Rather than do their own hunting, they use their high vantage to scavenge carrion. Baunos take shelter to avoid the lightning during an Inclemency. When a little intimidation is called for, they vibrate their thorax feathers to create a deafening roar. You can get screamer pods from them with the Hook Slinger.",
+  "map": "Winged wyverns that vibrate their thoraxes to create a deafening roar. You can nab screamer pods from them by firing the Hook Slinger.",
+  "weak": [
+   "Fire",
+   "Water",
+   "Thunder",
+   "Ice"
+  ],
+  "loc": [
+   "Windward Plains"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Slinger Grab",
+     "Screamer Pod",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Wingdrake Hide",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Slinger Grab",
+     "Screamer Pod",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Wingdrake Hide+",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/baunos.webp"
+ },
+ {
+  "n": "Blango",
+  "cls": "Fanged Beast",
+  "d": "",
+  "map": "",
+  "weak": [
+   "Fire"
+  ],
+  "loc": [
+   "Iceshard Cliffs"
+  ],
+  "flash": true,
+  "drops": {
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Blango Pelt+",
+     50.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Colossal Bone",
+     50.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Colossal Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/blango.webp"
+ },
+ {
+  "n": "Bulaqchi",
+  "cls": "Neopteron",
+  "d": "Neopterons that inhabit the Windward Plains. They use their needle-like mouths to pour digestive juices into carrion to dissolve it into easily consumed fluids. Feeding makes them bloated and sluggish, so they have to rest on walls or ceilings. Their forelegs double as sensory organs that they use to assess their surroundings, but they are quite sensitive, so a loud noise is usually enough to immobilize a Bulaqchi.",
+  "map": "Neopterons that use swarming tactics to contain and subdue prey, then dissolve it from the inside. Sonic bombs will disable their sensory organs.",
+  "weak": [
+   "Fire"
+  ],
+  "loc": [
+   "Windward Plains"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Bulaqchi Shell",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Monster Fluid",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Bulaqchi Shell",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Monster Fluid",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Honey",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Mystery Bone",
+     20.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Bulaqchi Carapace",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Monster Broth",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Bulaqchi Carapace",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Monster Broth",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Honey",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Sturdy Bone",
+     20.0
+    ]
+   ]
+  },
+  "ic": "img/sm/bulaqchi.webp"
+ },
+ {
+  "n": "Ceratonoth",
+  "cls": "Herbivore",
+  "d": "Male Ceratonoth, known for their large herds. During sandstorms, they use their large spikes to channel any lightning strikes. This process sometimes causes fulgurite to form on parts of their bodies. A male responds quickly when a large predator attacks and makes an effort to lead his herd to safety.",
+  "map": "Map Description (Male): Male Ceratonoth. They use their large spikes to disperse lightning into the ground and protect the females of their sizeable herds.",
+  "weak": [
+   "Fire",
+   "Water",
+   "Thunder",
+   "Ice"
+  ],
+  "loc": [
+   "Windward Plains"
+  ],
+  "flash": true,
+  "drops": {},
+  "ic": "img/sm/ceratonoth.webp"
+ },
+ {
+  "n": "Comaqchi",
+  "cls": "Neopteron",
+  "d": "Neopterons that inhabit the Iceshard Cliffs. Comaqchi rarely move around, staying adhered to the walls most of the time in large colonies. Their forelegs are well adapted to striking, and they can use their well-developed tail stingers to inject a sleeping agent that make targets easier to prey upon.",
+  "map": "Neopterons with well-developed tail stingers and forelegs. They surround prey in colonies, using their tails to inject a sleeping agent.",
+  "weak": [
+   "Fire"
+  ],
+  "loc": [
+   "Iceshard Cliffs"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Comaqchi Shell",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Monster Fluid",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Comaqchi Shell",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Monster Fluid",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Frozen Icebone",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Sleep Herb",
+     20.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Comaqchi Carapace",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Monster Broth",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Comaqchi Carapace",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Monster Broth",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Frozen Icebone",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Sleep Herb",
+     20.0
+    ]
+   ]
+  },
+  "ic": "img/sm/comaqchi.webp"
+ },
+ {
+  "n": "Conga",
+  "cls": "Fanged Beast",
+  "d": "Fanged beasts with pink fur. Packs typically consist of females and juveniles. An adult male Congalala may occasionally be sighted within a pack, but these are non-social creatures that don’t establish a chain of command. Beware their terrific flatulence, as they will use it to inflict stench on perceived threats.",
+  "map": "Fanged Beasts with pink fur that prefer mild, damp climates. Generally, they don't form large packs and only live together in small numbers.",
+  "weak": [
+   "Fire"
+  ],
+  "loc": [
+   "Scarlet Forest"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Brute Bone",
+     50.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Conga Pelt",
+     50.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Brute Bone",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Colossal Bone",
+     50.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Conga Pelt+",
+     50.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Colossal Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/conga.webp"
+ },
+ {
+  "n": "Dalthydon",
+  "cls": "Herbivore",
+  "d": "Herbivores that live in herds and move between habitats in response to environmental changes. Dalthydon are bred as livestock and play an important role in human life. Although they are docile in general, when the herd is in danger, they assume a group defensive formation and use their evolved cranial plating as a weapon.",
+  "map": "Herbivores that move between habitats in response to environmental changes. When in danger, they use their head plating to fight back.",
+  "weak": [],
+  "loc": [
+   "Windward Plains",
+   "Scarlet Forest"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Raw Meat",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Raw Meat",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/dalthydon.webp"
+ },
+ {
+  "n": "Gajios",
+  "cls": "Leviathan",
+  "d": "Leviathans with distinct snouts that live near water. If the water is deep enough, a Gajios will stay submerged with only the tip of its nose exposed, waiting for prey to wander by. You can obtain bleeding pods with the Hook Slinger - but not without a fight.",
+  "map": "Leviathans with distinct snouts that live near water. Obtain bleeding pods by firing your Hook Slinger at them.",
+  "weak": [
+   "Fire",
+   "Thunder",
+   "Ice"
+  ],
+  "loc": [
+   "Windward Plains",
+   "Scarlet Forest"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Sharp Fang",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Acute Fang",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/gajios.webp"
+ },
+ {
+  "n": "Gelidron",
+  "cls": "Amphibian",
+  "d": "Amphibians commonly found in Oilwell Basin. Subcutaneous slime protects them from getting burned. Gelidron lay ambushes, waiting to snap up prey with their big, meaty tongues. Fine hairs on their digits, combined with sharp claws, allow them to climb straight up walls. Unfortunately for the Gelidron, their edible parts are delicious, putting them in high demand with carnivores in the wild… as well as in Azuz.",
+  "map": "Amphibians that have adapted to their dry, hot habitat by producing a protective slime. Their tasty flesh makes them a target of carnivores.",
+  "weak": [
+   "Thunder"
+  ],
+  "loc": [
+   "Oilwell Basin"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Raw Meat",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Raw Meat",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/gelidron.webp"
+ },
+ {
+  "n": "Guardian Seikret",
+  "cls": "Construct",
+  "d": "Artificial wyverns created by an ancient civilization. They dash through the Ruins of Wyveria in search of Wyvern Milk, their source of energy. Unlike the original Seikret, the Guardian types are aggressive and have sharp, dangerous claws on their unique forelegs. They generally travel in packs of two or three, but if threatened, they may call for more help and try to surround the adversary.",
+  "map": "Artificial wyverns created by an ancient civilization. They hatch from small cocoons and travel in packs, attacking with sharp claws.",
+  "weak": [
+   "Dragon"
+  ],
+  "loc": [
+   "Ruins of Wyveria"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Guardian Seikret Feather",
+     70.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Sharp Fang",
+     30.0
+    ],
+    [
+     "Gathered",
+     "Carves (Crystalized)",
+     "Crushed Crystal",
+     75.0
+    ],
+    [
+     "Gathered",
+     "Carves (Crystalized)",
+     "Cloudy Crystal",
+     25.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Guardian Seikret Feather",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Sharp Fang",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Nourishing Extract",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Tough Guardian Bone",
+     20.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Guardian Seikret Feather+",
+     70.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Acute Fang",
+     30.0
+    ],
+    [
+     "Gathered",
+     "Carves (Crystalized)",
+     "Cloudy Crystal",
+     50.0
+    ],
+    [
+     "Gathered",
+     "Carves (Crystalized)",
+     "Crushed Crystal",
+     50.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Acute Fang",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Guardian Seikret Feather+",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Nourishing Extract",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Tough Guardian Bone",
+     20.0
+    ]
+   ]
+  },
+  "ic": "img/sm/guardian-seikret.webp"
+ },
+ {
+  "n": "Harpios",
+  "cls": "Wingdrake",
+  "d": "Winged wyverns that are identifiable by the long, sharp horn on their heads - which just so happen to make great Slinger ammo. Large as the Harpios may be, they never attack hunters, choosing instead to stay by the water and prey on fish. On occasions when large fish scare the smaller ones to the surface, you might even get to see a bona fide Harpios feeding frenzy.",
+  "map": "Winged wyverns that are identifiable by the long, sharp horn on their heads. Obtain piercing pods by firing your Hook Slinger at them.",
+  "weak": [
+   "Fire",
+   "Water",
+   "Thunder",
+   "Ice"
+  ],
+  "loc": [
+   "Scarlet Forest",
+   "Oilwell Basin"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Wingdrake Hide",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Wingdrake Hide+",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/harpios.webp"
+ },
+ {
+  "n": "Kranodath",
+  "cls": "Bird Wyvern",
+  "d": "Carnivores that prowl Oilwell Basin. Their skulls have evolved in a way that lets them expand and contract the plating, and lunge at prey with hammer-like blows. They hunt Gelidron and keep their packs small. There have been accounts of Kranodath engaging larger monsters while feeding, where they cling to the enemy’s skull and stun it with repeated head bashes.",
+  "map": "Small monsters that prowl Oilwell Basin, hunting in small packs. They have been known to engage larger monsters while feeding.",
+  "weak": [
+   "Water"
+  ],
+  "loc": [
+   "Oilwell Basin"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Kranodath Skull",
+     75.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Sharp Fang",
+     25.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Dropped Materials",
+     "Krano Copper",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Kranodath Skull",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Sharp Fang",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Charred Oilbone",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Dragonite Ore",
+     20.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Kranodath Skull+",
+     75.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Acute Fang",
+     25.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Dropped Materials",
+     "Krano Pyrite",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Acute Fang",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Kranodath Skull+",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Charred Oilbone",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Dragonite Ore",
+     20.0
+    ]
+   ]
+  },
+  "ic": "img/sm/kranodath.webp"
+ },
+ {
+  "n": "Nerscylla Hatchling",
+  "cls": "Temnoceran",
+  "d": "The larval form of a temnoceran that inhabits the Iceshard Cliffs. At this stage, they cannot use webbing or status ailments like adult Nerscylla, but these little fellows like to gang up, surround prey, and then pounce all at once.",
+  "map": "Newly-hatched Nerscylla larvae. They form colonies in the bodies of devoured prey, nests, and other hidey-holes, and react as a group when provoked.",
+  "weak": [
+   "Thunder"
+  ],
+  "loc": [
+   "Iceshard Cliffs"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Monster Fluid",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Monster Fluid",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Monster Broth",
+     100.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Monster Broth",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/nerscylla-hatchling.webp"
+ },
+ {
+  "n": "Omega Micros",
+  "cls": "Unknown",
+  "d": "Characteristics: Small machines manufactured by Omega Planetes. They home in on hunters, then self-destruct. Because they're sensitive to sound, a sonic bomb can be used to draw their attention. Additionally, they occasionally create a shield when destroyed, protecting against certain attacks, which could prove advantageous.",
+  "map": "Small machines made by Omega Planetes. They home in on targets, then self-destruct. Reports suggest that they are quite sensitive to sound.",
+  "weak": [
+   "Thunder"
+  ],
+  "loc": [
+   "Iceshard Cliffs",
+   "Rimechain Peak"
+  ],
+  "flash": false,
+  "drops": {
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Gunpowder",
+     80.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Omega Screw",
+     20.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Gunpowder",
+     80.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Omega Screw",
+     20.0
+    ]
+   ]
+  },
+  "ic": "img/sm/omega-micros.webp"
+ },
+ {
+  "n": "Piragill",
+  "cls": "Leviathan",
+  "d": "Leviathans whose bodies are covered with beautiful scales and sharp blades. As a pack, they work together to surround prey, but since most Piragill are too timid to make the kill, they usually wait for an opening and lunge all at once. Don’t underestimate them; on water, their speed is unmatched, and those blades will make mincemeat of a hunter that wanders too close.",
+  "map": "Leviathans with beautiful scales and blade-like protrusions. They primarily inhabit the Scarlet Forest, and hunt in highly organised packs.",
+  "weak": [
+   "Thunder"
+  ],
+  "loc": [
+   "Scarlet Forest"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Piragill Fin",
+     70.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Sharp Fang",
+     30.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Piragill Fin",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Sharp Fang",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Machalite Ore",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Parashroom",
+     20.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Piragill Fin+",
+     70.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Acute Fang",
+     30.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Acute Fang",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Piragill Fin+",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Carbalite Ore",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Parashroom",
+     20.0
+    ]
+   ]
+  },
+  "ic": "img/sm/piragill.webp"
+ },
+ {
+  "n": "Porkeplume",
+  "cls": "Bird Wyvern",
+  "d": "Bird wyverns that live in herds at the heart of the Ruins of Wyveria. Porkeplumes are extremely timid and will protect themselves against threats by puffing out the bristles on their heads. If the situation escalates, a member of the herd will slam into the foe with its bristles, giving the other members a window to escape. The head bristles can be used as bleeding pods for the Slinger.",
+  "map": "Bird Wyverns with sharp bristles on their heads. Obtain Slinger ammo that is effective at creating wounds by firing your Hook Slinger at them.",
+  "weak": [
+   "Fire"
+  ],
+  "loc": [
+   "Iceshard Cliffs",
+   "Ruins of Wyveria"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Sharp Fang",
+     75.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Mystery Bone",
+     25.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Acute Fang",
+     75.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Sturdy Bone",
+     25.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/porkeplume.webp"
+ },
+ {
+  "n": "Rafma",
+  "cls": "Herbivore",
+  "d": "Herbivores that live in cold regions. Rafma form herds with a large alpha at the head. When threatened, the alpha discharges static electricity stored in its horn to shock foes and defend the herd. This horn can also be targeted with the hook slinger to get paralytic ammo. Rafma have been sighted moving along dizzyingly steep cliffsides, to the wonderment of observers.",
+  "map": "Map Description (Alpha): Herbivores that live primarily in cold regions. The larger alphas protect the herd, and can be harvested for paralytic Slinger ammo.",
+  "weak": [
+   "Fire"
+  ],
+  "loc": [
+   "Iceshard Cliffs",
+   "Ruins of Wyveria"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Raw Meat",
+     75.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Mystery Bone",
+     25.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Raw Meat",
+     75.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Sturdy Bone",
+     25.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ]
+   ]
+  },
+  "ic": "img/sm/rafma.webp"
+ },
+ {
+  "n": "Talioth",
+  "cls": "Bird Wyvern",
+  "d": "Carnivores that prowl the Windward Plains. Their distinct jaw is designed to grab prey and not let go, and they excel at working together to hunt and deal with intruders. It’s not uncommon to see a pack of Talioth take on a bigger monster and win by sheer numbers; a clever hunter will take advantage of this and use Talioth to distract or weaken their main target.",
+  "map": "Carnivores that work together to attack intruders using their powerful jaws. A clever hunter can turn them against larger monsters.",
+  "weak": [
+   "Fire",
+   "Water",
+   "Thunder",
+   "Ice"
+  ],
+  "loc": [
+   "Windward Plains"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Talioth Scale",
+     70.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Sharp Fang",
+     30.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Mystery Bone",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Sharp Fang",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Talioth Scale",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Earth Crystal",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Ration",
+     20.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Talioth Scale+",
+     70.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Acute Fang",
+     30.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Sturdy Bone",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Acute Fang",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Talioth Scale+",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Earth Crystal",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Ration",
+     20.0
+    ]
+   ]
+  },
+  "ic": "img/sm/talioth.webp"
+ },
+ {
+  "n": "Vespoid",
+  "cls": "Neopteron",
+  "d": "Neopterans with paralyzing poison stingers on their abdomen. Since Vespoids are attracted to light, hunters can use brightmoss to mark large monsters, which Vespoid will then attack and paralyze. To finish off a Vespoid without damaging its delicate materials, a hunter must avoid blunt trauma and use attacks that gradually drain its health. Vespoid fluids are useful for crafting with monster bones.",
+  "map": "Neopterons with paralysing poison stingers. They are quite fragile, so carefully take them down with your Slinger or poison to safely carve materials.",
+  "weak": [
+   "Fire",
+   "Poison"
+  ],
+  "loc": [
+   "Scarlet Forest",
+   "Oilwell Basin",
+   "Iceshard Cliffs",
+   "Ruins of Wyveria"
+  ],
+  "flash": true,
+  "drops": {
+   "low": [
+    [
+     "Gathered",
+     "Carves",
+     "Vespoid Shell",
+     42.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Vespoid Wing",
+     35.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Monster Fluid",
+     23.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Monster Fluid",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Vespoid Shell",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Vespoid Wing",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Honey",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Monster Fluid",
+     20.0
+    ]
+   ],
+   "high": [
+    [
+     "Gathered",
+     "Carves",
+     "Vespoid Carapace",
+     42.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Vespoid Innerwing",
+     35.0
+    ],
+    [
+     "Gathered",
+     "Carves",
+     "Monster Broth",
+     23.0
+    ],
+    [
+     "Gathered",
+     "Carves (Rotten)",
+     "Monster Broth",
+     100.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Vespoid Carapace",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Vespoid Innerwing",
+     30.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Honey",
+     20.0
+    ],
+    [
+     "Quest Rewards",
+     "Hunt Rewards",
+     "Monster Broth",
+     20.0
+    ]
+   ]
+  },
+  "ic": "img/sm/vespoid.webp"
+ }
+]

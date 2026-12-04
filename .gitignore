@@ -1,0 +1,11 @@
+# Android app package (not ours to redistribute)
+*.xapk
+*.apk
+
+# Headless Chrome profile left behind by tools/render_maps.py
+raw/wildsmap/assets/.chrome/
+
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc

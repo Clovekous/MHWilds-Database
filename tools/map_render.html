@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#1a2223;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const P = Object.fromEntries(new URLSearchParams(location.search));
+const [x0, x1, z0, z1, ymin, ymax] = ['x0', 'x1', 'z0', 'z1', 'ymin', 'ymax'].map(k => +P[k]);
+const A = P.a || 'assets/';
+const W = innerWidth, H = innerHeight;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1); renderer.localClippingEnabled = true;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#1a2223');
+const cam = new THREE.OrthographicCamera(x0 - (x0 + x1) / 2, x1 - (x0 + x1) / 2, (z1 - z0) / 2, -(z1 - z0) / 2, 1, 5000);
+cam.position.set((x0 + x1) / 2, 2000, (z0 + z1) / 2); cam.up.set(0, 0, -1); cam.lookAt((x0 + x1) / 2, 0, (z0 + z1) / 2);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8070, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(-400, 900, -300); scene.add(sun);
+const clip = [new THREE.Plane(new THREE.Vector3(0, -1, 0), ymax), new THREE.Plane(new THREE.Vector3(0, 1, 0), -ymin)];
+const tl = new THREE.TextureLoader();
+const tex = (f, rep) => { const t = tl.load(A + f); t.colorSpace = THREE.SRGBColorSpace; if (rep) { t.wrapS = t.wrapT = THREE.RepeatWrapping; } t.flipY = false; return t; };
+const normal = tl.load(A + 'normalv2.png'); normal.wrapS = normal.wrapT = THREE.RepeatWrapping; normal.flipY = false;
+const std = (map) => new THREE.MeshStandardMaterial({ map, normalMap: normal, clippingPlanes: clip, side: THREE.DoubleSide });
+const M = { main: std(tex('maindiffuse.png')), water: std(tex('mainotherdiffuse.png', 1)), o1: std(tex('mainOther01Diffuse.png', 1)), o2: std(tex('mainOther02Diffuse.png', 1)),
+  wall: new THREE.MeshStandardMaterial({ map: tex('walldiffuse.png'), clippingPlanes: clip, side: THREE.DoubleSide }),
+  outline: new THREE.MeshBasicMaterial({ map: tex('outlinediffuse.png'), clippingPlanes: clip, side: THREE.DoubleSide }) };
+new GLTFLoader().load(A + 'map.glb', g => {
+  g.scene.traverse(c => {
+    if (!c.isMesh) return;
+    const n = c.name;
+    if (n.includes('DotRoot') || n.includes('line') || n.includes('lambert')) { c.visible = false; return; }
+    c.material = n.includes('mainOther00') ? M.water : n.includes('mainOther01') ? M.o1 : n.includes('mainOther02') ? M.o2 : n.includes('outline') ? M.outline : n.includes('wall') ? M.wall : M.main;
+  });
+  scene.add(g.scene);
+  const go = () => { renderer.render(scene, cam); document.title = 'ready'; };
+  THREE.DefaultLoadingManager.onLoad = go; setTimeout(go, 4000);
+}, undefined, e => { document.title = 'error ' + e; });
+</script></body></html>
